@@ -61,11 +61,11 @@ let
   sources = {
     x86_64-linux = {
       debArch = "amd64";
-      hash = "sha256-g5GQqp/9aHSUqtYFGntQrs9tRxjKrlCIScIqRcY3gIg=";
+      hash = "sha256-3kJgefRGIEh9FZs2jTEp69a9iNl1bvnc60EEiW27uPQ=";
     };
     aarch64-linux = {
       debArch = "arm64";
-      hash = "sha256-ymztvpGHKPQcEg2or909eQ39+8w9fyn9l4WPjU6VTD4=";
+      hash = "sha256-MeNoLxyaXsLrjymcDqLDZ4fHUi8QZ5oNf441SrtOIV8=";
     };
   };
 
@@ -135,7 +135,7 @@ let
 in
 stdenv.mkDerivation (finalAttrs: {
   pname = "claude-desktop";
-  version = "18.57950.1";
+  version = "18.57950.2";
 
   src = fetchurl {
     url = "https://downloads.claude.ai/claude-desktop/apt/stable/pool/main/c/claude-desktop/claude-desktop_${finalAttrs.version}_${source.debArch}.deb";
